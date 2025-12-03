@@ -1,5 +1,5 @@
 # Mapping and Monitoring of Palsa Mires in Norway
-<!-- PLEASE fill out this README template in english -->
+<!-- PLEASE fill out this README template in english. For an example see: https://github.com/Naturkart-miljodir/nk-uv-demo -->
 <!-- Update the LICENSE badge if you change the license type -->
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
