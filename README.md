@@ -19,12 +19,11 @@ Please fill out this README.md template folowing the instructions (view raw file
 **Table of Contents**
 <!-- AUTO-GENERATED TOC: Update this table of contents by the vscode-extension "yzhang.markdown-all-in-one" -->
 
-- [Project Overview](#project-overview)
-- [Getting Started](#getting-started)
-- [Development](#development)
-- [Development Workflow](#development-workflow)
-- [License](#license)
-
+1. [Project Overview](#project-overview)
+2. [Getting Started](#getting-started)
+3. [Development Workflow](#development-workflow)
+4. [Documentation](#documentation)
+5. [License](#license)
 
 ## Project Overview
 
@@ -62,11 +61,10 @@ Palsas are subarctic peat mounds with a permanently frozen core. Palsa mires are
 | **Security Scan - CodeQL** | <Add status shield here> | Security analysis for <language-name> |
 | **Dependabot** |  | Automated dependency updates |
 
-
 ## Getting Started
 <!-- MANDATORY: Provide instructions for getting started with the project here. -->
 
-### Installation 
+### Installation
 <!-- MANDATORY: Provide installation instructions here.
 e.g. pip install <package-name> developed by this project -->
 
@@ -79,7 +77,7 @@ e.g. pip install <package-name> developed by this project -->
 ### Setup
 <!-- MANDATORY: Provide instructions for setting up a development environment here. -->
 
-## Development Workflow 
+## Development Workflow
 <!-- OPTIONAL: Provide instructions for the typical development workflow here. Otherwise remove -->
 
 ### Code Quality Standards
