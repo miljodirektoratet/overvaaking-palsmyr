@@ -1,7 +1,12 @@
-# Mapping and Monitoring of Palsa Mires in Norway
-<!-- PLEASE fill out this README template in english. For an example see: https://github.com/Naturkart-miljodir/nk-uv-demo -->
-<!-- Update the LICENSE badge if you change the license type -->
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+# palsa-monitoring | Mapping and Monitoring of Palsa Mires in Norway
+<!-- PLEASE fill out this README template in english. 
+For an example see: https://github.com/Naturkart-miljodir/nk-uv-demo 
+Replace title with format: "<repo-name> | <Project Full Name in English>" -->
+
+<!-- LICENSE BADGES: Update or add badges below as needed. 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0) -->
+
+Please fill out this README.md template folowing the instructions (view raw file to see comments). Remove all instructions and comments when done.
 
 **Norwegian Title:** Kartlegging og overvåking av palsmyr i Norge med fjernmåling  
 **Project Owner:** Norwegian Environment Agency (NEA)  
@@ -12,6 +17,7 @@
 ---
 
 **Table of Contents**
+<!-- AUTO-GENERATED TOC: Update this table of contents by the vscode-extension "yzhang.markdown-all-in-one" -->
 
 - [Project Overview](#project-overview)
 - [Getting Started](#getting-started)
@@ -32,8 +38,8 @@ Palsas are subarctic peat mounds with a permanently frozen core. Palsa mires are
 
 ### Key Features
 
-- ..
-- ..
+- <...>
+- <...>
 
 ### Resulting Products
 <!-- MANDATORY: List the main resulting datasetts, applications, or other products resulting from this project. -->
@@ -52,8 +58,8 @@ Palsas are subarctic peat mounds with a permanently frozen core. Palsa mires are
 <!-- OPTIONAL: Add any relevant workflow status badges to this table.  -->
 
 | Job | Status | Description |
-|---|---|---|
-| **Security Scan - CodeQL** | ![Status](https://img.shields.io/github/actions/workflow/status/miljodirektoratet/overvaaking-palsmyr/codeql.yml?branch=main) | Python and GHA security analysis |
+|-----|--------|-------------|
+| **Security Scan - CodeQL** | <Add status shield here> | Security analysis for <language-name> |
 | **Dependabot** |  | Automated dependency updates |
 
 
@@ -64,7 +70,7 @@ Palsas are subarctic peat mounds with a permanently frozen core. Palsa mires are
 <!-- MANDATORY: Provide installation instructions here.
 e.g. pip install <package-name> developed by this project -->
 
-## Development
+### Development
 <!-- MANDATORY: Provide instructions for setting up a development environment here. -->
 
 ### Prerequisites
@@ -82,12 +88,12 @@ e.g. pip install <package-name> developed by this project -->
 ### GHA Workflows
 <!-- Provide details about GitHub Actions workflows here. Otherwise remove -->
 
-### Documentation
+## Documentation
 <!-- OPTIONAL: Provide details about documentation here. Otherwise remove -->
 
 ## License
 <!-- MANDATORY: add a license file and update the badge at the top of this README accordingly. -->
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the <...> License - see the [LICENSE](LICENSE) file for details.
 
 ---
